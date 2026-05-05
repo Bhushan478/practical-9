@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive CSS3 Demo</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<!-- Icons (Font Awesome) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    }
+
+    header {
+        text-align: center;
+        color: white;
+        padding: 20px;
+        animation: fadeIn 2s ease-in;
+    }
+
+    /* Multi-column text */
+    .content {
+        column-count: 3;
+        column-gap: 20px;
+        padding: 20px;
+        color: #333;
+        background: white;
+        margin: 20px;
+        border-radius: 10px;
+    }
+
+    /* Cards with transform */
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        width: 250px;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .card:hover {
+        transform: rotate(3deg) scale(1.05);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    /* Icons */
+    .icon {
+        font-size: 40px;
+        margin-bottom: 10px;
+        color: #007bff;
+    }
+
+    /* Animation */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .content {
+            column-count: 2;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .content {
+            column-count: 1;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Responsive CSS3 Webpage</h1>
+    <p>Using Columns, Fonts, Icons, Animation & Transformations</p>
+</header>
+
+<!-- Multi-column Section -->
+<div class="content">
+    <p>
+        CSS3 allows developers to create visually appealing and responsive web pages.
+        Multiple column layouts help organize content like newspapers. Animations and
+        transformations make interfaces interactive and engaging. Responsive design ensures
+        compatibility across devices.
+    </p>
+    <p>
+        Web fonts improve typography while icons enhance UI clarity. Using CSS3 features,
+        modern websites achieve better user experience without heavy scripts. This example
+        demonstrates how different features work together.
+    </p>
+    <p>
+        Resize the browser window to see how the layout adapts dynamically. Hover over
+        cards below to see transformation effects.
+    </p>
+</div>
+
+<!-- Cards Section -->
+<div class="cards">
+
+    <div class="card">
+        <i class="fa-solid fa-laptop-code icon"></i>
+        <h3>Development</h3>
+        <p>Modern web development using CSS3 and HTML5.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-paint-brush icon"></i>
+        <h3>Design</h3>
+        <p>Creative and responsive UI/UX design techniques.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-mobile-screen icon"></i>
+        <h3>Responsive</h3>
+        <p>Optimized for mobile, tablet, and desktop screens.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 CSS3 Demo Page</p>
+</footer>
+
+</body>
+</html>
